@@ -1,0 +1,114 @@
+/* General Reset */
+body {
+  font-family: "Poppins", Arial, sans-serif;
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #264653; /* Deep teal background */
+  color: #ffffff; /* White for text */
+  overflow: hidden;
+}
+
+/* Game Container */
+.game-container {
+  text-align: center;
+  background: #2a9d8f; /* Vibrant teal background for the container */
+  border-radius: 12px;
+  padding: 30px 25px;
+  width: 85%;
+  max-width: 400px;
+  box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.25); /* Subtle shadow */
+  color: #ffffff; /* White content */
+  position: relative;
+}
+
+/* Heading */
+h1 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: #ffffff; /* White for heading */
+  border-bottom: 3px solid rgba(255, 255, 255, 0.4); /* Subtle underline */
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+/* Flag Container */
+#flag-container {
+  width: 100%;
+  height: 180px;
+  margin: 20px 0;
+  background-size: cover;
+  background-position: center;
+  border-radius: 8px;
+  border: none;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.2); /* Softer shadow */
+}
+
+/* Options Container */
+#options-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* Two buttons per row */
+  gap: 15px;
+  margin-top: 20px;
+}
+
+/* Buttons */
+button {
+  padding: 12px 18px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  color: #2a9d8f; /* Vibrant teal text */
+  background: #ffffff; /* Clean white background */
+  border: none;
+  border-radius: 8px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.15); /* Modern shadow */
+  transition: all 0.3s ease-in-out;
+  text-transform: uppercase;
+}
+
+button:hover {
+  transform: translateY(-3px); /* Subtle hover animation */
+  box-shadow: 0px 6px 12px rgba(0, 0, 0, 0.25); /* Stronger shadow */
+  background: #2a9d8f; /* Vibrant teal hover */
+  color: #ffffff; /* White text on hover */
+}
+
+button:active {
+  transform: scale(0.95);
+  box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+/* Score Display */
+#score {
+  font-size: 1.2rem;
+  margin-top: 15px;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.8); /* Subtle white */
+}
+
+#score-value {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #ffffff; /* White score */
+  text-shadow: 0px 2px 4px rgba(0, 0, 0, 0.2); /* Clean shadow */
+}
+
+/* Footer (optional modern addition) */
+.footer {
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.7); /* Muted white text */
+  position: absolute;
+  bottom: 15px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+/* Add spacing between elements */
+.game-container > * {
+  margin-bottom: 15px;
+}
